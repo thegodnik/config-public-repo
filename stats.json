@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-15",
-  "tested": 1474,
-  "dropped": 213,
-  "recovered": 0,
-  "active_count": 85,
-  "cf_active_count": 0,
+  "date": "2026-12-16",
+  "tested": 433,
+  "dropped": 174,
+  "recovered": 9,
+  "upgrades": 0,
+  "active_count": 93,
+  "cf_active_count": 1,
   "clean_ips": {
     "mci": "172.66.213.38",
     "mtn": "203.32.121.53",
     "tci": "104.16.4.103"
-  },
-  "upgrades": 0
+  }
 }
