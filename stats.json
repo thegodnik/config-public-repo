@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-19",
-  "tested": 815,
-  "dropped": 181,
+  "date": "2026-12-20",
+  "tested": 536,
+  "dropped": 145,
   "recovered": 0,
   "expired_daily": 0,
   "upgrades": 0,
-  "active_count": 60,
-  "cf_active_count": 3,
+  "active_count": 67,
+  "cf_active_count": 2,
   "clean_ips": {
     "mci": "172.66.213.38",
     "mtn": "203.32.121.53",
