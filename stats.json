@@ -1,9 +1,9 @@
 {
   "date": "2026-12-22",
-  "tested": 1770,
-  "dropped": 755,
+  "tested": 2132,
+  "dropped": 903,
   "recovered": 0,
-  "expired_daily": 195,
+  "expired_daily": 225,
   "upgrades": 0,
   "active_count": 73,
   "cf_active_count": 1,
